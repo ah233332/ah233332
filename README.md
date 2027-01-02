@@ -46,7 +46,9 @@
 ---
 
 ## 🌱 最近在做
-- 📘 **Go** ——正在做一个海量用户通讯系统 
+
+- 📘 **Go** —— 持续完善 [TalkMesh](https://github.com/ah233332/TalkMesh)，关注消息可靠性、性能压测与部署
+
 ---
 
 ## 📌 Featured Projects
@@ -55,8 +57,8 @@
 
 | 项目 | 描述 | 技术栈 |
 |------|------|--------|
-| 📘 [GoStudy](https://github.com/ah233332/GoStudy) | Go 学习练习：基础语法、标准库、项目 | Go |
-| 🛠️ [TalkCase](https://github.com/ah233332/TalkCase) | 海量用户通讯系统 | Go |
+| 📘 [GoStudy](https://github.com/ah233332/GoStudy) | Go 学习练习：基础语法、标准库、并发与 Redis | Go |
+| 🛠️ [TalkMesh](https://github.com/ah233332/TalkMesh) | 即时通讯系统：自定义 TCP 协议、网页端、ACK 重发与 Docker 部署 | Go / Redis / Docker |
 
 </div>
 
